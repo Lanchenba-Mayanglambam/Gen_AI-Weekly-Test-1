@@ -1,0 +1,18 @@
+# Environment variables (never commit real API keys)
+.env
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local vector database (rebuilt automatically from data/)
+chroma_db/
+
+# macOS system files
+.DS_Store
